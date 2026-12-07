@@ -1,0 +1,37 @@
+{
+  "primal_solution": [
+    6,
+    0,
+    0,
+    9
+  ],
+  "primal_value": 54,
+  "dual_solution": [
+    "3/2",
+    "4",
+    "0"
+  ],
+  "dual_value": "54",
+  "dual_slacks": [
+    "0",
+    "7/2",
+    "9/2",
+    "0"
+  ],
+  "primal_slacks": [
+    0,
+    0,
+    11
+  ],
+  "integer_feasible_points": 135,
+  "integer_optima": [
+    [
+      6,
+      0,
+      0,
+      9
+    ]
+  ],
+  "integer_value": 54,
+  "integrality_gap": 0
+}

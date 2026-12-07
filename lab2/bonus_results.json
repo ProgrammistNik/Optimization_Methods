@@ -1,0 +1,179 @@
+[
+  {
+    "name": "rastrigin",
+    "expression": "x**2 - 10*cos(2*pi*x) + 10",
+    "interval": [
+      -5,
+      5
+    ],
+    "first_derivative": "2*x + 20*pi*sin(2*pi*x)",
+    "second_derivative": "40*pi**2*cos(2*pi*x) + 2",
+    "candidates": [
+      {
+        "x_exact": "-5",
+        "x": -5.0,
+        "abs_derivative": 10.0
+      },
+      {
+        "x_exact": "(-10*pi + acos(-1/(20*pi**2)))/(2*pi)",
+        "x": -4.749193708190238,
+        "abs_derivative": 53.332659361881156
+      },
+      {
+        "x_exact": "(-8*pi - acos(-1/(20*pi**2)))/(2*pi)",
+        "x": -4.250806291809762,
+        "abs_derivative": 71.33265936188116
+      },
+      {
+        "x_exact": "(-8*pi + acos(-1/(20*pi**2)))/(2*pi)",
+        "x": -3.7491937081902376,
+        "abs_derivative": 55.332659361881156
+      },
+      {
+        "x_exact": "(-6*pi - acos(-1/(20*pi**2)))/(2*pi)",
+        "x": -3.2508062918097624,
+        "abs_derivative": 69.33265936188116
+      },
+      {
+        "x_exact": "(-6*pi + acos(-1/(20*pi**2)))/(2*pi)",
+        "x": -2.7491937081902376,
+        "abs_derivative": 57.332659361881156
+      },
+      {
+        "x_exact": "(-4*pi - acos(-1/(20*pi**2)))/(2*pi)",
+        "x": -2.2508062918097624,
+        "abs_derivative": 67.33265936188116
+      },
+      {
+        "x_exact": "(-4*pi + acos(-1/(20*pi**2)))/(2*pi)",
+        "x": -1.7491937081902376,
+        "abs_derivative": 59.332659361881156
+      },
+      {
+        "x_exact": "(-2*pi - acos(-1/(20*pi**2)))/(2*pi)",
+        "x": -1.2508062918097624,
+        "abs_derivative": 65.33265936188116
+      },
+      {
+        "x_exact": "(-2*pi + acos(-1/(20*pi**2)))/(2*pi)",
+        "x": -0.7491937081902377,
+        "abs_derivative": 61.332659361881156
+      },
+      {
+        "x_exact": "-acos(-1/(20*pi**2))/(2*pi)",
+        "x": -0.2508062918097623,
+        "abs_derivative": 63.332659361881156
+      },
+      {
+        "x_exact": "acos(-1/(20*pi**2))/(2*pi)",
+        "x": 0.2508062918097623,
+        "abs_derivative": 63.332659361881156
+      },
+      {
+        "x_exact": "(-acos(-1/(20*pi**2)) + 2*pi)/(2*pi)",
+        "x": 0.7491937081902377,
+        "abs_derivative": 61.332659361881156
+      },
+      {
+        "x_exact": "(acos(-1/(20*pi**2)) + 2*pi)/(2*pi)",
+        "x": 1.2508062918097624,
+        "abs_derivative": 65.33265936188116
+      },
+      {
+        "x_exact": "(-acos(-1/(20*pi**2)) + 4*pi)/(2*pi)",
+        "x": 1.7491937081902376,
+        "abs_derivative": 59.332659361881156
+      },
+      {
+        "x_exact": "(acos(-1/(20*pi**2)) + 4*pi)/(2*pi)",
+        "x": 2.2508062918097624,
+        "abs_derivative": 67.33265936188116
+      },
+      {
+        "x_exact": "(-acos(-1/(20*pi**2)) + 6*pi)/(2*pi)",
+        "x": 2.7491937081902376,
+        "abs_derivative": 57.332659361881156
+      },
+      {
+        "x_exact": "(acos(-1/(20*pi**2)) + 6*pi)/(2*pi)",
+        "x": 3.2508062918097624,
+        "abs_derivative": 69.33265936188116
+      },
+      {
+        "x_exact": "(-acos(-1/(20*pi**2)) + 8*pi)/(2*pi)",
+        "x": 3.7491937081902376,
+        "abs_derivative": 55.332659361881156
+      },
+      {
+        "x_exact": "(acos(-1/(20*pi**2)) + 8*pi)/(2*pi)",
+        "x": 4.250806291809762,
+        "abs_derivative": 71.33265936188116
+      },
+      {
+        "x_exact": "(-acos(-1/(20*pi**2)) + 10*pi)/(2*pi)",
+        "x": 4.749193708190238,
+        "abs_derivative": 53.332659361881156
+      },
+      {
+        "x_exact": "5",
+        "x": 5.0,
+        "abs_derivative": 10.0
+      }
+    ],
+    "L_exact": "(acos(-1/(20*pi**2)) + 8*pi + sqrt(-1 + 400*pi**4))/pi",
+    "L": 71.33265936188116,
+    "L_used": 71.33265936195251,
+    "x_best": 0.0,
+    "f_best": 0.0,
+    "evaluations": 154,
+    "lower_bound": -0.008777019878032342,
+    "optimality_gap_bound": 0.008777019878032342,
+    "status": "converged"
+  },
+  {
+    "name": "sin",
+    "expression": "x + sin(pi*x)",
+    "interval": [
+      0,
+      4
+    ],
+    "first_derivative": "pi*cos(pi*x) + 1",
+    "second_derivative": "-pi**2*sin(pi*x)",
+    "candidates": [
+      {
+        "x_exact": "0",
+        "x": 0.0,
+        "abs_derivative": 4.141592653589793
+      },
+      {
+        "x_exact": "1",
+        "x": 1.0,
+        "abs_derivative": 2.141592653589793
+      },
+      {
+        "x_exact": "2",
+        "x": 2.0,
+        "abs_derivative": 4.141592653589793
+      },
+      {
+        "x_exact": "3",
+        "x": 3.0,
+        "abs_derivative": 2.141592653589793
+      },
+      {
+        "x_exact": "4",
+        "x": 4.0,
+        "abs_derivative": 4.141592653589793
+      }
+    ],
+    "L_exact": "1 + pi",
+    "L": 4.141592653589793,
+    "L_used": 4.141592653593936,
+    "x_best": 0,
+    "f_best": 0.0,
+    "evaluations": 12,
+    "lower_bound": -5.5785273120508017e-08,
+    "optimality_gap_bound": 5.5785273120508017e-08,
+    "status": "converged"
+  }
+]

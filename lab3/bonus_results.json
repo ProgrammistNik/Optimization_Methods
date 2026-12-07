@@ -1,0 +1,22 @@
+[
+  {
+    "point": [
+      "-sqrt(3)",
+      "-sqrt(3)",
+      "-sqrt(3)"
+    ],
+    "value": "-3*sqrt(3)",
+    "lambda": "sqrt(3)/6",
+    "constraint_residual": "0"
+  },
+  {
+    "point": [
+      "sqrt(3)",
+      "sqrt(3)",
+      "sqrt(3)"
+    ],
+    "value": "3*sqrt(3)",
+    "lambda": "-sqrt(3)/6",
+    "constraint_residual": "0"
+  }
+]
